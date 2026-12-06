@@ -1,0 +1,48 @@
+{
+  "name": "codementor",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/copy-monaco.mjs",
+    "prebuild": "node scripts/copy-monaco.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test:auth": "node --test --test-isolation=none tests/auth-validation.test.ts tests/auth-redirects.test.ts",
+    "test:admin": "node --test --test-isolation=none tests/admin-authorization.test.ts tests/admin-directory.test.ts tests/admin-dashboard.test.ts",
+    "test:admin-cms": "node --test --test-isolation=none tests/admin-cms.test.ts",
+    "test:recovery": "node --test --test-isolation=none tests/password-recovery.test.ts",
+    "test:learning": "node --test --test-isolation=none tests/learning.test.ts",
+    "check:content": "node scripts/generate-curriculum-seed.mjs --check",
+    "check:practice": "node scripts/generate-practice-seed.mjs --check",
+    "test:practice": "node --test --test-isolation=none tests/practice.test.ts",
+    "test:practice-drafts": "node --test --test-isolation=none tests/practice-drafts.test.ts",
+    "test:assessments": "node --test --test-isolation=none tests/assessments.test.ts",
+    "test:analytics": "node --test --test-isolation=none tests/analytics.test.ts",
+    "test:competency": "node --test --test-isolation=none tests/competency.test.ts",
+    "test": "npm run test:auth && npm run test:admin && npm run test:admin-cms && npm run test:recovery && npm run test:learning && npm run test:practice && npm run test:practice-drafts && npm run test:assessments && npm run test:analytics && npm run test:competency && npm run check:content && npm run check:practice"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "4.7.0",
+    "monaco-editor": "0.56.0",
+    "@supabase/ssr": "0.12.4",
+    "@supabase/supabase-js": "2.117.2",
+    "next": "16.3.4",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "20.19.43",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.3.4",
+    "supabase": "^3.1.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.3"
+  }
+}

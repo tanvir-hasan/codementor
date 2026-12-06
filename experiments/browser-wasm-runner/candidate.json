@@ -1,0 +1,12 @@
+{
+  "candidate": "Runno",
+  "package": "@runno/wasi",
+  "exactCandidateVersion": "0.10.3",
+  "installationStatus": "BLOCKED — NOT INSTALLED",
+  "integrity": null,
+  "productionAdapterEnabled": false,
+  "assets": [],
+  "assetsStatus": "NOT ACQUIRED; no verified compiler, linker or sysroot digests",
+  "languageModesToQualify": ["-std=c11", "-std=c++17"],
+  "note": "Candidate metadata is not a dependency installation or an asset pin. No runtime CDN fallback exists."
+}

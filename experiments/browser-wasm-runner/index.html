@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CodeMentor isolated Wasm experiment</title><link rel="stylesheet" href="/style.css"></head>
+<body><main><h1>Browser C/C++ feasibility experiment</h1>
+<p class="notice"><strong>Runtime unavailable — source execution disabled.</strong> Compiler dependencies could not be downloaded. This is an isolated control harness, not a working C/C++ runner or a secure student-code sandbox.</p>
+<p>Local, non-authoritative public-example feedback only. No marks, competency evidence or server execution.</p>
+<div class="row"><label>Demonstration program<select id="example"></select></label><label>Language<select id="language"><option value="c">C (C11 unverified)</option><option value="cpp">C++ (C++17 unverified)</option></select></label></div>
+<label>Source — 32 KiB UTF-8 maximum<textarea id="source" rows="12" spellcheck="false"></textarea></label>
+<div class="row"><label>Public sample input — 8 KiB maximum<textarea id="stdin" rows="4"></textarea></label><label>Expected public output<textarea id="expected" rows="4"></textarea></label></div>
+<div class="row"><button id="run" disabled title="Compiler assets and safety qualification unavailable">Run (unavailable)</button><button id="cancel" disabled>Cancel</button><a href="/harness.html">Explicit control-harness checks</a></div>
+<p id="status" role="status">No source has been executed.</p><p id="indicators"></p>
+<h2>Compilation diagnostics</h2><pre id="compilation">Unavailable — no compiler installed.</pre>
+<h2>Program output</h2><pre id="stdout"></pre><h2>Runtime diagnostics / stderr</h2><pre id="stderr"></pre>
+<p>Comparison v1 normalizes line endings, ignores trailing spaces/tabs per line and at most one final newline. Leading spaces and extra blank lines matter.</p>
+</main><script type="module" src="/src/ui.mjs"></script></body></html>

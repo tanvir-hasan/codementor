@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorState({ reset }: { reset: () => void }) { return <section role="alert" className="rounded-xl border bg-white p-7"><h1 className="text-xl font-semibold">Practice Lab could not be loaded</h1><p className="mt-3 text-sm">Please try again or contact the project maintainer. No execution result has been assumed.</p><button type="button" onClick={reset} className="mt-5 min-h-11 rounded-lg bg-[#244b36] px-4 text-sm font-semibold text-white">Try again</button></section>; }

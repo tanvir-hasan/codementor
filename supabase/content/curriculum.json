@@ -1,0 +1,16 @@
+{
+  "subjects": [
+    { "id": "10000000-0000-4000-8000-000000000001", "slug": "programming-fundamentals", "title": "Programming Fundamentals", "description": "Build a shared foundation in C and C++: program flow, functions, arrays, strings and memory.", "position": 1 },
+    { "id": "10000000-0000-4000-8000-000000000002", "slug": "data-structures", "title": "Data Structures", "description": "Use arrays, stacks, queues and linked lists to organize data. Read after Programming Fundamentals.", "position": 2 }
+  ],
+  "lessons": [
+    { "id": "20000000-0000-4000-8000-000000000001", "subject": "programming-fundamentals", "slug": "first-program-and-values", "title": "Your first program: values, types and input", "position": 1, "version": 1 },
+    { "id": "20000000-0000-4000-8000-000000000002", "subject": "programming-fundamentals", "slug": "decisions-and-loops", "title": "Decisions, loops and tracing execution", "position": 2, "version": 1 },
+    { "id": "20000000-0000-4000-8000-000000000003", "subject": "programming-fundamentals", "slug": "functions-and-scope", "title": "Functions, parameters and scope", "position": 3, "version": 1 },
+    { "id": "20000000-0000-4000-8000-000000000004", "subject": "programming-fundamentals", "slug": "arrays-and-strings", "title": "Arrays, indices and strings", "position": 4, "version": 1 },
+    { "id": "20000000-0000-4000-8000-000000000005", "subject": "programming-fundamentals", "slug": "pointers-and-lifetime", "title": "Pointers, addresses and object lifetime", "position": 5, "version": 1 },
+    { "id": "20000000-0000-4000-8000-000000000006", "subject": "data-structures", "slug": "array-search", "title": "Array traversal and searching", "position": 1, "version": 1 },
+    { "id": "20000000-0000-4000-8000-000000000007", "subject": "data-structures", "slug": "stacks-and-queues", "title": "Stacks and queues: choosing an access rule", "position": 2, "version": 1 },
+    { "id": "20000000-0000-4000-8000-000000000008", "subject": "data-structures", "slug": "linked-lists", "title": "Singly linked lists and safe traversal", "position": 3, "version": 1 }
+  ]
+}
